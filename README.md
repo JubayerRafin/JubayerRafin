@@ -58,15 +58,11 @@ deployment, and I measure them: accuracy on held-out data, latency, and tests in
 
 - **Woosong University**, Daejeon, Korea: Department of AI & Big Data <!-- add degree and expected graduation, e.g. "B.S., expected 2027" -->
 
-<!-- Fill these in, then remove the comment markers so they show:
-
 ## Languages
 
-For example: English (fluent), Bengali (native), Korean (TOPIK level _)
+English (fluent) · Bangla (native) · Korean (basic to intermediate)
 
 ## Contact
 
-- Email: your.email@example.com
-- LinkedIn: https://www.linkedin.com/in/your-profile
-- Portfolio or CV: link
--->
+- Email: [mjhossain808@gmail.com](mailto:mjhossain808@gmail.com)
+- LinkedIn: [linkedin.com/in/jubayer-hossain-rafin](https://www.linkedin.com/in/jubayer-hossain-rafin)
